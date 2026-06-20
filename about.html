@@ -1,278 +1,280 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About NeuraFlow AI</title>
-    <meta name="description" content="Learn about NeuraFlow AI — our mission, story, team, and values.">
-    <meta property="og:title" content="About NeuraFlow AI">
-    <meta property="og:description" content="Learn about NeuraFlow AI — our mission, story, team, and values.">
-    <meta property="og:type" content="website">
-    <script src="https://cdn.tailwindcss.com"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Learn about NeuraFlow AI — our mission, story, team, and values." />
+  <meta property="og:title" content="About NeuraFlow AI" />
+  <meta property="og:description" content="Learn about NeuraFlow AI — our mission, story, team, and values." />
+  <meta property="og:type" content="website" />
+  <title>About — NeuraFlow AI</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/main.css" />
 </head>
-<body class="bg-slate-900 text-white font-sans antialiased">
+<body class="bg-slate-900 text-white">
 
-    <!-- Navigation -->
-    <nav id="navbar" class="fixed top-0 left-0 w-full z-50 transition-shadow">
-        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-            <a href="index.html" class="text-2xl font-bold text-indigo-500">NeuraFlow AI</a>
-            <ul class="hidden md:flex space-x-8">
-                <li><a href="index.html" class="text-slate-300 hover:text-white transition">Home</a></li>
-                <li><a href="about.html" class="text-white border-b-2 border-indigo-500 pb-1">About</a></li>
-                <li><a href="services.html" class="text-slate-300 hover:text-white transition">Services</a></li>
-                <li><a href="contact.html" class="text-slate-300 hover:text-white transition">Contact</a></li>
-            </ul>
-            <button id="menu-toggle" class="md:hidden text-white">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
-                </svg>
-            </button>
+  <!-- Navigation -->
+  <nav id="navbar" class="fixed top-0 left-0 w-full z-50 transition-shadow">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <a href="/" class="text-2xl font-bold text-indigo-500">NeuraFlow AI</a>
+        <div class="hidden md:flex space-x-8">
+          <a href="/" class="nav-link text-slate-300 hover:text-white font-medium transition">Home</a>
+          <a href="/about.html" class="nav-link text-slate-300 hover:text-white font-medium transition">About</a>
+          <a href="/services.html" class="nav-link text-slate-300 hover:text-white font-medium transition">Services</a>
+          <a href="/contact.html" class="nav-link text-slate-300 hover:text-white font-medium transition">Contact</a>
         </div>
-        <ul id="mobile-menu" class="hidden md:hidden px-6 pb-4 space-y-2">
-            <li><a href="index.html" class="block text-slate-300 hover:text-white transition">Home</a></li>
-            <li><a href="about.html" class="block text-white border-l-2 border-indigo-500 pl-2">About</a></li>
-            <li><a href="services.html" class="block text-slate-300 hover:text-white transition">Services</a></li>
-            <li><a href="contact.html" class="block text-slate-300 hover:text-white transition">Contact</a></li>
-        </ul>
-    </nav>
+        <button id="menu-toggle" class="md:hidden text-white focus:outline-none">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+      <div id="mobile-menu" class="hidden md:hidden pb-4 space-y-2">
+        <a href="/" class="nav-link block text-slate-300 hover:text-white font-medium">Home</a>
+        <a href="/about.html" class="nav-link block text-slate-300 hover:text-white font-medium">About</a>
+        <a href="/services.html" class="nav-link block text-slate-300 hover:text-white font-medium">Services</a>
+        <a href="/contact.html" class="nav-link block text-slate-300 hover:text-white font-medium">Contact</a>
+      </div>
+    </div>
+  </nav>
 
-    <main>
-        <!-- Page Hero -->
-        <section class="pt-32 pb-16 bg-gradient-to-b from-slate-900 to-slate-800">
-            <div class="max-w-7xl mx-auto px-6">
-                <nav class="text-sm text-slate-400 mb-4">
-                    <a href="index.html" class="hover:text-white transition">Home</a>
-                    <span class="mx-2">/</span>
-                    <span class="text-white">About</span>
-                </nav>
-                <h1 class="text-4xl md:text-5xl font-bold">About NeuraFlow AI</h1>
-                <p class="mt-4 text-lg text-slate-300 max-w-2xl">We're on a mission to make artificial intelligence accessible, practical, and transformative for businesses of every size.</p>
-            </div>
-        </section>
+  <main>
 
-        <!-- Mission Section -->
-        <section class="py-20 bg-slate-900">
-            <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
-                <div>
-                    <h2 class="text-3xl font-bold mb-6">Our Mission</h2>
-                    <p class="text-slate-300 leading-relaxed mb-4">NeuraFlow AI exists to bridge the gap between cutting-edge artificial intelligence research and real-world business applications. We believe every organization deserves access to intelligent tools that drive growth and efficiency.</p>
-                    <p class="text-slate-300 leading-relaxed">Our team combines deep technical expertise with strategic thinking to deliver AI solutions that are not just powerful — they're practical, scalable, and built to last.</p>
-                </div>
-                <div class="flex justify-center">
-                    <svg class="w-full max-w-md" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <circle cx="200" cy="150" r="120" stroke="rgba(99,102,241,0.3)" stroke-width="2"/>
-                        <circle cx="200" cy="150" r="80" stroke="rgba(99,102,241,0.2)" stroke-width="2"/>
-                        <circle cx="200" cy="150" r="40" stroke="rgba(99,102,241,0.4)" stroke-width="2"/>
-                        <circle cx="200" cy="150" r="8" fill="#6366f1"/>
-                        <line x1="200" y1="30" x2="200" y2="70" stroke="#6366f1" stroke-width="2"/>
-                        <line x1="200" y1="230" x2="200" y2="270" stroke="#6366f1" stroke-width="2"/>
-                        <line x1="80" y1="150" x2="120" y2="150" stroke="#6366f1" stroke-width="2"/>
-                        <line x1="280" y1="150" x2="320" y2="150" stroke="#6366f1" stroke-width="2"/>
-                        <circle cx="200" cy="30" r="6" fill="rgba(99,102,241,0.6)"/>
-                        <circle cx="200" cy="270" r="6" fill="rgba(99,102,241,0.6)"/>
-                        <circle cx="80" cy="150" r="6" fill="rgba(99,102,241,0.6)"/>
-                        <circle cx="320" cy="150" r="6" fill="rgba(99,102,241,0.6)"/>
-                        <circle cx="115" cy="85" r="5" fill="rgba(99,102,241,0.4)"/>
-                        <circle cx="285" cy="85" r="5" fill="rgba(99,102,241,0.4)"/>
-                        <circle cx="115" cy="215" r="5" fill="rgba(99,102,241,0.4)"/>
-                        <circle cx="285" cy="215" r="5" fill="rgba(99,102,241,0.4)"/>
-                        <line x1="115" y1="85" x2="200" y2="150" stroke="rgba(99,102,241,0.15)" stroke-width="1"/>
-                        <line x1="285" y1="85" x2="200" y2="150" stroke="rgba(99,102,241,0.15)" stroke-width="1"/>
-                        <line x1="115" y1="215" x2="200" y2="150" stroke="rgba(99,102,241,0.15)" stroke-width="1"/>
-                        <line x1="285" y1="215" x2="200" y2="150" stroke="rgba(99,102,241,0.15)" stroke-width="1"/>
-                    </svg>
-                </div>
-            </div>
-        </section>
+    <!-- Page Hero -->
+    <section class="pt-32 pb-16 bg-gradient-to-b from-slate-900 to-slate-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <nav class="text-sm text-slate-400 mb-4">
+          <a href="/" class="hover:text-white transition">Home</a>
+          <span class="mx-2">/</span>
+          <span class="text-white">About</span>
+        </nav>
+        <h1 class="text-4xl md:text-5xl font-bold">About NeuraFlow AI</h1>
+        <p class="mt-4 text-lg text-slate-300 max-w-2xl">We're on a mission to make artificial intelligence accessible, practical, and transformative for businesses of every size.</p>
+      </div>
+    </section>
 
-        <!-- Our Story Timeline -->
-        <section class="py-20 bg-slate-800">
-            <div class="max-w-4xl mx-auto px-6">
-                <h2 class="text-3xl font-bold text-center mb-16">Our Story</h2>
-                <div class="relative">
-                    <div class="absolute left-4 md:left-1/2 top-0 bottom-0 w-px bg-indigo-500/30 -translate-x-1/2"></div>
-
-                    <!-- 2021 -->
-                    <div class="relative flex flex-col md:flex-row items-start mb-16">
-                        <div class="md:w-1/2 md:pr-12 md:text-right ml-12 md:ml-0">
-                            <span class="text-indigo-400 font-semibold text-sm">2021</span>
-                            <h3 class="text-xl font-bold mt-1">Founded</h3>
-                            <p class="text-slate-300 mt-2">NeuraFlow AI was born from a shared vision between AI researchers and industry veterans to democratize artificial intelligence for mid-market businesses.</p>
-                        </div>
-                        <div class="absolute left-4 md:left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-indigo-500 ring-4 ring-slate-800"></div>
-                    </div>
-
-                    <!-- 2022 -->
-                    <div class="relative flex flex-col md:flex-row-reverse items-start mb-16">
-                        <div class="md:w-1/2 md:pl-12 ml-12 md:ml-0">
-                            <span class="text-indigo-400 font-semibold text-sm">2022</span>
-                            <h3 class="text-xl font-bold mt-1">First 50 Clients</h3>
-                            <p class="text-slate-300 mt-2">Reached a milestone of 50 active clients across healthcare, fintech, and e-commerce. Launched our proprietary model deployment pipeline.</p>
-                        </div>
-                        <div class="absolute left-4 md:left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-indigo-500 ring-4 ring-slate-800"></div>
-                    </div>
-
-                    <!-- 2023 -->
-                    <div class="relative flex flex-col md:flex-row items-start mb-16">
-                        <div class="md:w-1/2 md:pr-12 md:text-right ml-12 md:ml-0">
-                            <span class="text-indigo-400 font-semibold text-sm">2023</span>
-                            <h3 class="text-xl font-bold mt-1">Series A & Expansion</h3>
-                            <p class="text-slate-300 mt-2">Secured Series A funding and expanded the team to 30+ engineers and data scientists. Opened our second office in San Francisco.</p>
-                        </div>
-                        <div class="absolute left-4 md:left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-indigo-500 ring-4 ring-slate-800"></div>
-                    </div>
-
-                    <!-- 2024 -->
-                    <div class="relative flex flex-col md:flex-row-reverse items-start">
-                        <div class="md:w-1/2 md:pl-12 ml-12 md:ml-0">
-                            <span class="text-indigo-400 font-semibold text-sm">2024</span>
-                            <h3 class="text-xl font-bold mt-1">Global Reach</h3>
-                            <p class="text-slate-300 mt-2">Serving 200+ clients worldwide with enterprise-grade AI solutions. Launched NeuraFlow Studio, our no-code AI platform for business teams.</p>
-                        </div>
-                        <div class="absolute left-4 md:left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-indigo-500 ring-4 ring-slate-800"></div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Team Section -->
-        <section class="py-20 bg-slate-900">
-            <div class="max-w-7xl mx-auto px-6">
-                <h2 class="text-3xl font-bold text-center mb-4">Meet the Team</h2>
-                <p class="text-slate-300 text-center mb-12 max-w-2xl mx-auto">The people behind NeuraFlow AI — a diverse group of engineers, researchers, and strategists passionate about AI.</p>
-                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
-                    <!-- Team Member 1 -->
-                    <div class="bg-slate-800 rounded-xl p-8 text-center hover:ring-2 hover:ring-indigo-500 transition">
-                        <div class="w-20 h-20 rounded-full bg-indigo-500/30 flex items-center justify-center mx-auto mb-4">
-                            <span class="text-2xl font-bold text-indigo-300">SL</span>
-                        </div>
-                        <h3 class="text-xl font-bold">Sarah Lin</h3>
-                        <p class="text-indigo-400 text-sm mt-1">CEO & Co-Founder</p>
-                        <p class="text-slate-300 mt-3 text-sm leading-relaxed">Former ML lead at Google Brain with 12 years in AI research. Sarah drives the vision and strategy behind NeuraFlow's product roadmap.</p>
-                    </div>
-                    <!-- Team Member 2 -->
-                    <div class="bg-slate-800 rounded-xl p-8 text-center hover:ring-2 hover:ring-indigo-500 transition">
-                        <div class="w-20 h-20 rounded-full bg-indigo-500/30 flex items-center justify-center mx-auto mb-4">
-                            <span class="text-2xl font-bold text-indigo-300">MR</span>
-                        </div>
-                        <h3 class="text-xl font-bold">Marcus Rivera</h3>
-                        <p class="text-indigo-400 text-sm mt-1">CTO & Co-Founder</p>
-                        <p class="text-slate-300 mt-3 text-sm leading-relaxed">Full-stack engineer turned AI architect. Marcus built scalable ML infrastructure at Stripe before co-founding NeuraFlow.</p>
-                    </div>
-                    <!-- Team Member 3 -->
-                    <div class="bg-slate-800 rounded-xl p-8 text-center hover:ring-2 hover:ring-indigo-500 transition">
-                        <div class="w-20 h-20 rounded-full bg-indigo-500/30 flex items-center justify-center mx-auto mb-4">
-                            <span class="text-2xl font-bold text-indigo-300">AK</span>
-                        </div>
-                        <h3 class="text-xl font-bold">Aisha Khan</h3>
-                        <p class="text-indigo-400 text-sm mt-1">Head of Data Science</p>
-                        <p class="text-slate-300 mt-3 text-sm leading-relaxed">PhD in Computational Neuroscience from MIT. Aisha leads our model development team and oversees all research initiatives.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Values Section -->
-        <section class="py-20 bg-slate-800">
-            <div class="max-w-7xl mx-auto px-6">
-                <h2 class="text-3xl font-bold text-center mb-12">Our Values</h2>
-                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
-                    <!-- Value 1 -->
-                    <div class="text-center">
-                        <div class="w-14 h-14 rounded-lg bg-indigo-500/20 flex items-center justify-center mx-auto mb-4">
-                            <svg class="w-7 h-7 text-indigo-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
-                            </svg>
-                        </div>
-                        <h3 class="font-bold mb-2">Innovation</h3>
-                        <p class="text-slate-300 text-sm">We push boundaries and challenge assumptions to build AI that's ahead of the curve.</p>
-                    </div>
-                    <!-- Value 2 -->
-                    <div class="text-center">
-                        <div class="w-14 h-14 rounded-lg bg-indigo-500/20 flex items-center justify-center mx-auto mb-4">
-                            <svg class="w-7 h-7 text-indigo-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
-                            </svg>
-                        </div>
-                        <h3 class="font-bold mb-2">Trust</h3>
-                        <p class="text-slate-300 text-sm">Transparency and reliability are at the core of every solution we deliver.</p>
-                    </div>
-                    <!-- Value 3 -->
-                    <div class="text-center">
-                        <div class="w-14 h-14 rounded-lg bg-indigo-500/20 flex items-center justify-center mx-auto mb-4">
-                            <svg class="w-7 h-7 text-indigo-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
-                            </svg>
-                        </div>
-                        <h3 class="font-bold mb-2">Collaboration</h3>
-                        <p class="text-slate-300 text-sm">We work as partners, not vendors — your goals become our goals.</p>
-                    </div>
-                    <!-- Value 4 -->
-                    <div class="text-center">
-                        <div class="w-14 h-14 rounded-lg bg-indigo-500/20 flex items-center justify-center mx-auto mb-4">
-                            <svg class="w-7 h-7 text-indigo-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
-                            </svg>
-                        </div>
-                        <h3 class="font-bold mb-2">Impact</h3>
-                        <p class="text-slate-300 text-sm">Every solution we build is measured by the real-world results it delivers.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="bg-slate-950 py-12">
-        <div class="max-w-7xl mx-auto px-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
-            <div>
-                <span class="text-xl font-bold text-indigo-500">NeuraFlow AI</span>
-                <p class="text-slate-400 mt-2 text-sm">Building intelligent solutions for a smarter future.</p>
-            </div>
-            <div>
-                <h4 class="font-semibold mb-3">Quick Links</h4>
-                <ul class="space-y-2 text-slate-400 text-sm">
-                    <li><a href="index.html" class="hover:text-white transition">Home</a></li>
-                    <li><a href="about.html" class="hover:text-white transition">About</a></li>
-                    <li><a href="services.html" class="hover:text-white transition">Services</a></li>
-                    <li><a href="contact.html" class="hover:text-white transition">Contact</a></li>
-                </ul>
-            </div>
-            <div>
-                <h4 class="font-semibold mb-3">Connect</h4>
-                <div class="flex space-x-4">
-                    <a href="#" class="text-slate-400 hover:text-white transition">
-                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-                    </a>
-                    <a href="#" class="text-slate-400 hover:text-white transition">
-                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-                    </a>
-                    <a href="#" class="text-slate-400 hover:text-white transition">
-                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
-                    </a>
-                </div>
-            </div>
+    <!-- Mission Section -->
+    <section class="py-20 bg-slate-900">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <h2 class="text-3xl font-bold mb-6">Our Mission</h2>
+          <p class="text-slate-300 leading-relaxed mb-4">NeuraFlow AI exists to bridge the gap between cutting-edge artificial intelligence research and real-world business applications. We believe every organization deserves access to intelligent tools that drive growth and efficiency.</p>
+          <p class="text-slate-300 leading-relaxed">Our team combines deep technical expertise with strategic thinking to deliver AI solutions that are not just powerful — they're practical, scalable, and built to last.</p>
         </div>
-        <div class="max-w-7xl mx-auto px-6 mt-10 pt-6 border-t border-slate-800 text-center text-slate-500 text-sm">
-            &copy; 2024 NeuraFlow AI. All rights reserved.
+        <div class="flex justify-center">
+          <svg class="w-full max-w-md" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="200" cy="150" r="120" stroke="rgba(99,102,241,0.3)" stroke-width="2"/>
+            <circle cx="200" cy="150" r="80" stroke="rgba(99,102,241,0.2)" stroke-width="2"/>
+            <circle cx="200" cy="150" r="40" stroke="rgba(99,102,241,0.4)" stroke-width="2"/>
+            <circle cx="200" cy="150" r="8" fill="#6366f1"/>
+            <line x1="200" y1="30" x2="200" y2="70" stroke="#6366f1" stroke-width="2"/>
+            <line x1="200" y1="230" x2="200" y2="270" stroke="#6366f1" stroke-width="2"/>
+            <line x1="80" y1="150" x2="120" y2="150" stroke="#6366f1" stroke-width="2"/>
+            <line x1="280" y1="150" x2="320" y2="150" stroke="#6366f1" stroke-width="2"/>
+            <circle cx="200" cy="30" r="6" fill="rgba(99,102,241,0.6)"/>
+            <circle cx="200" cy="270" r="6" fill="rgba(99,102,241,0.6)"/>
+            <circle cx="80" cy="150" r="6" fill="rgba(99,102,241,0.6)"/>
+            <circle cx="320" cy="150" r="6" fill="rgba(99,102,241,0.6)"/>
+            <circle cx="115" cy="85" r="5" fill="rgba(99,102,241,0.4)"/>
+            <circle cx="285" cy="85" r="5" fill="rgba(99,102,241,0.4)"/>
+            <circle cx="115" cy="215" r="5" fill="rgba(99,102,241,0.4)"/>
+            <circle cx="285" cy="215" r="5" fill="rgba(99,102,241,0.4)"/>
+            <line x1="115" y1="85" x2="200" y2="150" stroke="rgba(99,102,241,0.15)" stroke-width="1"/>
+            <line x1="285" y1="85" x2="200" y2="150" stroke="rgba(99,102,241,0.15)" stroke-width="1"/>
+            <line x1="115" y1="215" x2="200" y2="150" stroke="rgba(99,102,241,0.15)" stroke-width="1"/>
+            <line x1="285" y1="215" x2="200" y2="150" stroke="rgba(99,102,241,0.15)" stroke-width="1"/>
+          </svg>
         </div>
-    </footer>
+      </div>
+    </section>
 
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-    <script>
-        // Mobile menu toggle
-        $('#menu-toggle').click(function () {
-            $('#mobile-menu').toggleClass('hidden');
-        });
+    <!-- Our Story Timeline -->
+    <section class="py-20 bg-slate-800">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl font-bold text-center mb-16">Our Story</h2>
+        <div class="relative">
+          <div class="absolute left-4 md:left-1/2 top-0 bottom-0 w-px bg-indigo-500/30 -translate-x-1/2"></div>
 
-        // Navbar shadow & blur on scroll
-        $(window).scroll(function () {
-            if ($(this).scrollTop() > 50) {
-                $('#navbar').addClass('bg-slate-900/95 backdrop-blur shadow-lg');
-            } else {
-                $('#navbar').removeClass('bg-slate-900/95 backdrop-blur shadow-lg');
-            }
-        });
-    </script>
+          <!-- 2021 -->
+          <div class="relative flex flex-col md:flex-row items-start mb-16">
+            <div class="md:w-1/2 md:pr-12 md:text-right ml-12 md:ml-0">
+              <span class="text-indigo-400 font-semibold text-sm">2021</span>
+              <h3 class="text-xl font-bold mt-1">Founded</h3>
+              <p class="text-slate-300 mt-2">NeuraFlow AI was born from a shared vision between AI researchers and industry veterans to democratize artificial intelligence for mid-market businesses.</p>
+            </div>
+            <div class="absolute left-4 md:left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-indigo-500 ring-4 ring-slate-800"></div>
+          </div>
+
+          <!-- 2022 -->
+          <div class="relative flex flex-col md:flex-row-reverse items-start mb-16">
+            <div class="md:w-1/2 md:pl-12 ml-12 md:ml-0">
+              <span class="text-indigo-400 font-semibold text-sm">2022</span>
+              <h3 class="text-xl font-bold mt-1">First 50 Clients</h3>
+              <p class="text-slate-300 mt-2">Reached a milestone of 50 active clients across healthcare, fintech, and e-commerce. Launched our proprietary model deployment pipeline.</p>
+            </div>
+            <div class="absolute left-4 md:left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-indigo-500 ring-4 ring-slate-800"></div>
+          </div>
+
+          <!-- 2023 -->
+          <div class="relative flex flex-col md:flex-row items-start mb-16">
+            <div class="md:w-1/2 md:pr-12 md:text-right ml-12 md:ml-0">
+              <span class="text-indigo-400 font-semibold text-sm">2023</span>
+              <h3 class="text-xl font-bold mt-1">Series A & Expansion</h3>
+              <p class="text-slate-300 mt-2">Secured Series A funding and expanded the team to 30+ engineers and data scientists. Opened our second office in San Francisco.</p>
+            </div>
+            <div class="absolute left-4 md:left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-indigo-500 ring-4 ring-slate-800"></div>
+          </div>
+
+          <!-- 2024 -->
+          <div class="relative flex flex-col md:flex-row-reverse items-start">
+            <div class="md:w-1/2 md:pl-12 ml-12 md:ml-0">
+              <span class="text-indigo-400 font-semibold text-sm">2024</span>
+              <h3 class="text-xl font-bold mt-1">Global Reach</h3>
+              <p class="text-slate-300 mt-2">Serving 200+ clients worldwide with enterprise-grade AI solutions. Launched NeuraFlow Studio, our no-code AI platform for business teams.</p>
+            </div>
+            <div class="absolute left-4 md:left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-indigo-500 ring-4 ring-slate-800"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="py-20 bg-slate-900">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl font-bold text-center mb-4">Meet the Team</h2>
+        <p class="text-slate-300 text-center mb-12 max-w-2xl mx-auto">The people behind NeuraFlow AI — a diverse group of engineers, researchers, and strategists passionate about AI.</p>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Team Member 1 -->
+          <div class="bg-slate-800 rounded-xl p-8 text-center hover:ring-2 hover:ring-indigo-500 transition">
+            <div class="w-20 h-20 rounded-full bg-indigo-500/30 flex items-center justify-center mx-auto mb-4">
+              <span class="text-2xl font-bold text-indigo-300">SL</span>
+            </div>
+            <h3 class="text-xl font-bold">Sarah Lin</h3>
+            <p class="text-indigo-400 text-sm mt-1">CEO & Co-Founder</p>
+            <p class="text-slate-300 mt-3 text-sm leading-relaxed">Former ML lead at Google Brain with 12 years in AI research. Sarah drives the vision and strategy behind NeuraFlow's product roadmap.</p>
+          </div>
+          <!-- Team Member 2 -->
+          <div class="bg-slate-800 rounded-xl p-8 text-center hover:ring-2 hover:ring-indigo-500 transition">
+            <div class="w-20 h-20 rounded-full bg-indigo-500/30 flex items-center justify-center mx-auto mb-4">
+              <span class="text-2xl font-bold text-indigo-300">MR</span>
+            </div>
+            <h3 class="text-xl font-bold">Marcus Rivera</h3>
+            <p class="text-indigo-400 text-sm mt-1">CTO & Co-Founder</p>
+            <p class="text-slate-300 mt-3 text-sm leading-relaxed">Full-stack engineer turned AI architect. Marcus built scalable ML infrastructure at Stripe before co-founding NeuraFlow.</p>
+          </div>
+          <!-- Team Member 3 -->
+          <div class="bg-slate-800 rounded-xl p-8 text-center hover:ring-2 hover:ring-indigo-500 transition">
+            <div class="w-20 h-20 rounded-full bg-indigo-500/30 flex items-center justify-center mx-auto mb-4">
+              <span class="text-2xl font-bold text-indigo-300">AK</span>
+            </div>
+            <h3 class="text-xl font-bold">Aisha Khan</h3>
+            <p class="text-indigo-400 text-sm mt-1">Head of Data Science</p>
+            <p class="text-slate-300 mt-3 text-sm leading-relaxed">PhD in Computational Neuroscience from MIT. Aisha leads our model development team and oversees all research initiatives.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="py-20 bg-slate-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl font-bold text-center mb-12">Our Values</h2>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <!-- Value 1 -->
+          <div class="text-center">
+            <div class="w-14 h-14 rounded-lg bg-indigo-500/20 flex items-center justify-center mx-auto mb-4">
+              <svg class="w-7 h-7 text-indigo-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+              </svg>
+            </div>
+            <h3 class="font-bold mb-2">Innovation</h3>
+            <p class="text-slate-300 text-sm">We push boundaries and challenge assumptions to build AI that's ahead of the curve.</p>
+          </div>
+          <!-- Value 2 -->
+          <div class="text-center">
+            <div class="w-14 h-14 rounded-lg bg-indigo-500/20 flex items-center justify-center mx-auto mb-4">
+              <svg class="w-7 h-7 text-indigo-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+              </svg>
+            </div>
+            <h3 class="font-bold mb-2">Trust</h3>
+            <p class="text-slate-300 text-sm">Transparency and reliability are at the core of every solution we deliver.</p>
+          </div>
+          <!-- Value 3 -->
+          <div class="text-center">
+            <div class="w-14 h-14 rounded-lg bg-indigo-500/20 flex items-center justify-center mx-auto mb-4">
+              <svg class="w-7 h-7 text-indigo-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+              </svg>
+            </div>
+            <h3 class="font-bold mb-2">Collaboration</h3>
+            <p class="text-slate-300 text-sm">We work as partners, not vendors — your goals become our goals.</p>
+          </div>
+          <!-- Value 4 -->
+          <div class="text-center">
+            <div class="w-14 h-14 rounded-lg bg-indigo-500/20 flex items-center justify-center mx-auto mb-4">
+              <svg class="w-7 h-7 text-indigo-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+              </svg>
+            </div>
+            <h3 class="font-bold mb-2">Impact</h3>
+            <p class="text-slate-300 text-sm">Every solution we build is measured by the real-world results it delivers.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-slate-950 text-slate-400 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div>
+          <h3 class="text-white text-xl font-bold mb-4">NeuraFlow AI</h3>
+          <p class="text-sm leading-relaxed">Empowering businesses with intelligent AI solutions that drive real results.</p>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4">Quick Links</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="/" class="hover:text-white transition">Home</a></li>
+            <li><a href="/about.html" class="hover:text-white transition">About</a></li>
+            <li><a href="/services.html" class="hover:text-white transition">Services</a></li>
+            <li><a href="/contact.html" class="hover:text-white transition">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4">Follow Us</h4>
+          <div class="flex space-x-4">
+            <a href="#" class="text-slate-400 hover:text-white transition" aria-label="Twitter">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="#" class="text-slate-400 hover:text-white transition" aria-label="LinkedIn">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="#" class="text-slate-400 hover:text-white transition" aria-label="GitHub">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-slate-800 mt-10 pt-6 text-center text-sm">
+        &copy; 2026 NeuraFlow AI. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top -->
+  <button id="scroll-top" class="fixed bottom-8 right-8 w-12 h-12 bg-indigo-500 hover:bg-indigo-600 text-white rounded-full shadow-lg flex items-center justify-center transition z-50">
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"/>
+    </svg>
+  </button>
+
+  <!-- Scripts -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="assets/js/main.js"></script>
+
 </body>
 </html>
